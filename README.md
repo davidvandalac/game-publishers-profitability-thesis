@@ -55,7 +55,7 @@ I compared Electronic Arts, Nintendo, Take-Two Interactive and Ubisoft over 15 f
 analiza_descriptiva.py   # descriptive statistics and trend charts
 modele_regresie.py       # panel models, diagnostics, robustness checks, Hausman test
 dataset.xlsx             # the panel dataset (sheet "1")
-images/                  # charts used in this README
+images/                  # charts
 ```
 
 ## Running the code
