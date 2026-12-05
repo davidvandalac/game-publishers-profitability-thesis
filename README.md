@@ -12,7 +12,7 @@ I compared Electronic Arts, Nintendo, Take-Two Interactive and Ubisoft over 15 f
 3. About 39% of a company's operating margin carries over into the next year, which reflects its business model and franchise portfolio.
 4. Net margin tracks operating margin almost one-to-one (coefficient 0.94, within R² = 0.90), even though the four companies pay taxes in the US, Japan and France.
 
-![R&D intensity vs. operating margin](images/rd_vs_operating_margin.png)
+![R&D intensity vs. operating margin](images/13_model3_scatter.png)
 *Each dot is one company in one year. Nintendo is in the top-left corner, Ubisoft in the bottom-right.*
 
 ## Data
@@ -44,9 +44,9 @@ I compared Electronic Arts, Nintendo, Take-Two Interactive and Ubisoft over 15 f
 
 | Average margins and cost intensities | Revenue growth (2011 = 100) |
 |---|---|
-| ![Averages](images/average_indicators.png) | ![Indexed revenue](images/indexed_revenue.png) |
+| ![Averages](images/08_medii_comparative.png) | ![Indexed revenue](images/09_revenue_index.png) |
 
-![Operating margin by year](images/operating_margin.png)
+![Operating margin by year](images/02_marja_operationala.png)
 *Operating margin by year. Ubisoft's 2023 drop came from delayed and underperforming releases. Take-Two's losses from 2023 on are mostly the Zynga impairment.*
 
 ## Files
